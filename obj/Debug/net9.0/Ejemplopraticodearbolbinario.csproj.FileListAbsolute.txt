@@ -1,0 +1,14 @@
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\bin\Debug\net9.0\Ejemplopraticodearbolbinario.exe
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\bin\Debug\net9.0\Ejemplopraticodearbolbinario.deps.json
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\bin\Debug\net9.0\Ejemplopraticodearbolbinario.runtimeconfig.json
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\bin\Debug\net9.0\Ejemplopraticodearbolbinario.dll
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\bin\Debug\net9.0\Ejemplopraticodearbolbinario.pdb
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.dll
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\refint\Ejemplopraticodearbolbinario.dll
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.pdb
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\Ejemplopraticodearbolbinario.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Escritorio\MAYRA UEA\PROYECTOS C#\SEMANA14\Ejemplopraticodearbolbinario\obj\Debug\net9.0\ref\Ejemplopraticodearbolbinario.dll
